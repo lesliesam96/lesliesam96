@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Leslie!
+# ![Hi, I'm Leslie! — AI Engineer](assets/leslie-banner.svg)
 
 🤖 AI Engineer building production-grade LLM applications, agentic workflows, and RAG systems at IBM  
 🎓 M.S. Computer Science, AI & Software Engineering — ESIEA Graduate School of Engineering, Paris  
@@ -11,8 +11,8 @@
 
 ## 📊 GitHub Stats
 
-![Leslie's GitHub Stats](https://github-readme-stats.vercel.app/api?username=lesliesam96&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lesliesam96&layout=compact&theme=tokyonight&hide_border=true)
+![Leslie's GitHub Stats](https://github-readme-stats.vercel.app/api?username=lesliesam96&show_icons=true&bg_color=FFD1DC&title_color=86164A&text_color=492139&icon_color=AD245D&ring_color=AD245D&border_radius=16&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lesliesam96&layout=compact&bg_color=FFD1DC&title_color=86164A&text_color=492139&icon_color=AD245D&ring_color=AD245D&border_radius=16&hide_border=true)
 
 ---
 
